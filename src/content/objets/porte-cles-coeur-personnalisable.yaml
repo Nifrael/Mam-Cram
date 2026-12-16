@@ -1,8 +1,8 @@
 titre: porte clés cœur personnalisable
-gamme: dernieres-creations
+gamme: petites-douceurs
 resume: porte clés cœur personnalisable ( jusqu'à 10 prénoms possibles)
 photos:
   - src: ./porte-cles-coeur-personnalisable/photos/0/src.jpg
     alt: porte clés cœur personnalisable ( jusqu'à 10 prénoms possibles)
 personnalisable: true
-misEnAvant: false
+misEnAvant: true
